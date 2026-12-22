@@ -1,0 +1,1 @@
+import{K as i,Lb as o,O as e,Ob as s}from"./chunk-CZ52FAQ5.js";var p=class r{constructor(t){this.http=t}apiUrl=`${s.apiUrl}/wishlist`;getWishlist(t){return this.http.get(`${this.apiUrl}/${t}`)}toggle(t){return this.http.post(this.apiUrl,t)}static \u0275fac=function(n){return new(n||r)(e(o))};static \u0275prov=i({token:r,factory:r.\u0275fac,providedIn:"root"})};export{p as a};
